@@ -220,6 +220,18 @@ renewable scholarship. Senior-division teams that place first through third at
 the World Championship in most categories earn larger LTU scholarship
 certificates. Details are in the [General Rules][general].
 
+## Videos
+
+All from the official Robofest Office YouTube channel.
+
+- [2027 Game: RoboPetCare Challenge](https://youtu.be/__THS9eUbaA): the game
+  we are entering in 2027.
+- [Game judging example 1](https://youtu.be/q9p3-SF1fpc) and
+  [example 2](https://youtu.be/Cb89SkGSLrs): how a run is judged and scored.
+- [Game judge tips: set up and scoring](https://youtu.be/6uTMhGlqvyY)
+- [Kickoff I meeting](https://youtu.be/i9VoPIPq8nE) (October 2, 2026) and
+  [Kickoff II](https://youtu.be/HTMWBngvvRk): the season kickoff recordings.
+
 ## Official links
 
 - [Robofest home](https://www.robofest.net/)
