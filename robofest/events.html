@@ -1,0 +1,183 @@
+---
+title: Robofest Events (2027)
+permalink: /robofest/events/
+---
+<!-- Every Robofest event and the divisions it offers, from
+     _data/robofest_events.json (a snapshot written by
+     _tools/fetch_robofest_events.py). The script at the bottom filters the
+     rows; without JS every event simply stays visible. The filters are kept
+     in the query string, so a filtered view can be shared as a link:
+       ?where=FL&grade=Jr&grade=Sr&division=Jr+Game&past=1
+     `where` is a value from the Where list (or `all`) and defaults to
+     Michigan; `grade` is Explorer, Jr or Sr. -->
+<style>
+  .rf-filters { margin: 1rem 0; padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px; }
+  .rf-filters > * { margin: 0 0 0.75rem; }
+  .rf-filters > :last-child { margin-bottom: 0; }
+  .rf-filters fieldset { border: 0; padding: 0; }
+  .rf-filters legend { padding: 0; font-weight: 700; }
+  .rf-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+  .rf-chips label {
+    cursor: pointer;
+    padding: 0.25rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    font-size: 0.9rem;
+  }
+  .rf-chips label:has(input:checked) { font-weight: 700; border-color: var(--primary-color); }
+  .rf-chips input { margin-right: 0.35rem; }
+  /* `hidden` loses to any author `display`, so restate it for what we hide. */
+  .rf-chips label[hidden], .rf-events tr[hidden] { display: none; }
+
+  .rf-events td { vertical-align: top; }
+  .rf-events td:first-child { white-space: nowrap; }
+  .rf-events small { display: block; color: var(--text-muted); }
+  .rf-events ul { margin: 0; padding-left: 1.1rem; }
+  .rf-events li { margin: 0; white-space: nowrap; }
+</style>
+
+{% assign rf = site.data.robofest_events %}
+{% assign regions = rf.events | map: "region" | uniq | sort %}
+
+<p>
+  Snapshot of the <a href="{{ rf.source }}">official Robofest {{ rf.year }} event list</a>
+  taken {{ rf.fetched | date: "%B %-d, %Y" }}. Team counts and registration
+  status keep changing, so check the event's own page before registering.
+</p>
+
+<div class="rf-filters">
+  <p>
+    <label for="rf-region"><strong>Where</strong></label>
+    <select id="rf-region">
+      {% for r in regions %}
+      <option value="{{ r }}"{% if r == "MI" %} selected{% endif %}>{% if r == "MI" %}Michigan{% else %}{{ r }}{% endif %}</option>
+      {% endfor %}
+      <option value="all">Everywhere</option>
+    </select>
+  </p>
+  <fieldset>
+    <legend>Grades <small>(school grade in spring {{ rf.year }})</small></legend>
+    <div class="rf-chips rf-grades">
+      <label><input type="checkbox" value="Explorer">Explorer (grades 1-4)</label>
+      <label><input type="checkbox" value="Jr">Junior (grades 5-8)</label>
+      <label><input type="checkbox" value="Sr">Senior (grades 9-12)</label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Divisions <small>(pick any to see only events that offer at least one)</small></legend>
+    <div class="rf-chips rf-divisions">
+      {% for d in rf.divisions %}
+      <label><input type="checkbox" value="{{ d | escape }}">{{ d }}</label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  <p><label><input type="checkbox" id="rf-past"> Show past events</label></p>
+  <p class="rf-status" aria-live="polite"></p>
+</div>
+
+<table class="rf-events">
+  <thead>
+    <tr><th>When</th><th>Event</th><th>Divisions <small>teams registered / spots</small></th><th>Registration</th></tr>
+  </thead>
+  <tbody>
+    {% for e in rf.events %}
+    <tr data-region="{{ e.region }}" data-date="{{ e.date }}" data-divisions="{{ e.divisions | map: 'name' | jsonify | escape }}">
+      <td>{{ e.date | date: "%a, %b %-d, %Y" }}<small>{{ e.time }}</small></td>
+      <td>
+        <a href="{{ e.url }}">{{ e.venue | default: e.id }}</a>
+        <small>{{ e.address | default: e.location }}</small>
+        <small>{{ e.id }}</small>
+        {% if e.note != "" %}<small>{{ e.note | truncate: 200 }}</small>{% endif %}
+      </td>
+      <td>
+        {% if e.divisions.size > 0 %}
+        <ul>
+          {% for d in e.divisions %}
+          {% assign n = d.teams | split: " / " %}
+          <li>{{ d.name }}: {{ d.teams }}{% if n[0] == n[1] %} <strong>(full)</strong>{% endif %}{% if d.fee != "$110.00" %} <small>{{ d.fee }}</small>{% endif %}</li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        Not posted yet
+        {% endif %}
+      </td>
+      <td>{{ e.status }}<small>closes {{ e.registration_closes | date: "%b %-d, %Y" }}</small></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<script>
+  (function () {
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.rf-events tbody tr'));
+    var boxes = Array.prototype.slice.call(document.querySelectorAll('.rf-divisions input'));
+    var grades = Array.prototype.slice.call(document.querySelectorAll('.rf-grades input'));
+    var region = document.getElementById('rf-region');
+    var showPast = document.getElementById('rf-past');
+    var status = document.querySelector('.rf-status');
+    if (!rows.length || !region || !showPast) return;
+
+    rows.forEach(function (row) { row.divisions = JSON.parse(row.dataset.divisions); });
+    // en-CA formats a date as YYYY-MM-DD, which compares in date order.
+    var today = new Date().toLocaleDateString('en-CA');
+
+    // 'Jr Game' and 'Warm Up Jr Game' are both Jr; 'Workshop' has no grade level.
+    function level(division) {
+      var m = /\b(Explorer|Jr|Sr)\b/.exec(division);
+      return m ? m[1] : '';
+    }
+    function checkedValues(inputs) {
+      return inputs.filter(function (i) { return i.checked; }).map(function (i) { return i.value; });
+    }
+
+    var KEYS = ['where', 'grade', 'division', 'past'];
+    var defaultRegion = region.value;
+    var params = new URLSearchParams(location.search);
+    var where = params.get('where');
+    if (Array.prototype.some.call(region.options, function (o) { return o.value === where; })) region.value = where;
+    grades.forEach(function (i) { i.checked = params.getAll('grade').indexOf(i.value) !== -1; });
+    boxes.forEach(function (i) { i.checked = params.getAll('division').indexOf(i.value) !== -1; });
+    showPast.checked = params.get('past') === '1';
+
+    function update() {
+      var levels = checkedValues(grades);
+      function inGrade(d) { return !levels.length || levels.indexOf(level(d)) !== -1; }
+      var inScope = rows.filter(function (row) {
+        return (region.value === 'all' || row.dataset.region === region.value) &&
+               (showPast.checked || row.dataset.date >= today);
+      });
+      // Only offer the divisions some event in this place has for these grades.
+      boxes.forEach(function (box) {
+        var offered = inGrade(box.value) && inScope.some(function (row) { return row.divisions.indexOf(box.value) !== -1; });
+        box.parentNode.hidden = !offered;
+        if (!offered) box.checked = false;
+      });
+      var wanted = checkedValues(boxes);
+      var shown = 0;
+      rows.forEach(function (row) {
+        var show = inScope.indexOf(row) !== -1 &&
+          ((!levels.length && !wanted.length) || row.divisions.some(function (d) {
+            return inGrade(d) && (!wanted.length || wanted.indexOf(d) !== -1);
+          }));
+        row.hidden = !show;
+        if (show) shown++;
+      });
+      status.textContent = shown
+        ? 'Showing ' + shown + ' of ' + rows.length + ' events.'
+        : 'No events match. Clear a filter or change where.';
+
+      // Start from the current query so parameters that are not ours survive.
+      var q = new URLSearchParams(location.search);
+      KEYS.forEach(function (k) { q.delete(k); });
+      if (region.value !== defaultRegion) q.set('where', region.value);
+      levels.forEach(function (v) { q.append('grade', v); });
+      wanted.forEach(function (v) { q.append('division', v); });
+      if (showPast.checked) q.set('past', '1');
+      var qs = q.toString();
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+    }
+
+    document.querySelector('.rf-filters').addEventListener('change', update);
+    update();
+  })();
+</script>

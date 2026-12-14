@@ -211,7 +211,8 @@ every event with its date, divisions, and whether it is still open.
 As of December 11, 2026 the Michigan sites listing Game qualifiers were Warren
 (March 13, Junior only), Grandville near Grand Rapids (March 20 and April 17),
 Clinton Township (April 3), and Bloomfield Hills (April 10). That list changes,
-so check the [sites page][sites].
+so check the [sites page][sites], or our [filterable events page](events/) for
+every Michigan event and the divisions it offers.
 
 ## Scholarships
 

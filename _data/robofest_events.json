@@ -1,0 +1,1369 @@
+{
+  "year": "2027",
+  "fetched": "2026-12-13",
+  "source": "https://www.robofest.net/rms/sites/2027",
+  "divisions": [
+    "Sr BipedQuest",
+    "Jr BottleSumo Classic",
+    "Sr BottleSumo Classic",
+    "Jr BottleSumo UL",
+    "Sr BottleSumo UL",
+    "Sr DroneQuest",
+    "Early Exhibition",
+    "Jr Exhibition",
+    "Sr Exhibition",
+    "Jr Game",
+    "Sr Game",
+    "Jr RoboArts",
+    "Sr RoboArts",
+    "Jr RoboCatapult",
+    "Jr RoboMed",
+    "Sr RoboMed",
+    "Explorer RoboParade",
+    "Jr RoboParade",
+    "Jr UMC",
+    "Sr UMC",
+    "Sr UMC Scholarship",
+    "Sr Vcc",
+    "Warm Up Jr Game",
+    "Warm Up Sr Game",
+    "Workshop"
+  ],
+  "events": [
+    {
+      "id": "Benghazi_Libya",
+      "url": "https://www.robofest.net/rms/sites/2027/Benghazi_Libya",
+      "location": "Benghazi",
+      "region": "International",
+      "date": "2026-09-20",
+      "time": "10:00AM - 5:00PM",
+      "registration_closes": "2026-09-17",
+      "status": "Past",
+      "venue": "Libyan International University",
+      "address": "Al Fawyhat - Kairouan Street, Benghazi, Libya",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "1 / 10",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "4 / 10",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "2 / 5",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "2 / 5",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr RoboArts",
+          "teams": "2 / 10",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr RoboArts",
+          "teams": "0 / 10",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "2 / 6",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "1 / 6",
+          "fee": "Collected by Site Host"
+        }
+      ]
+    },
+    {
+      "id": "Test_2027",
+      "url": "https://www.robofest.net/rms/sites/2027/Test_2027",
+      "location": "Southfield, MI",
+      "region": "MI",
+      "date": "2026-10-09",
+      "time": "12:00PM - 2:00PM",
+      "registration_closes": "2026-09-09",
+      "status": "Past",
+      "venue": "LTU",
+      "address": "21000 W Ten Mile Rd, Southfield, MI 48075",
+      "note": "Welcome to my testing site.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Warm Up Jr Game",
+          "teams": "0 / 5",
+          "fee": "$0.00"
+        },
+        {
+          "name": "Warm Up Sr Game",
+          "teams": "0 / 5",
+          "fee": "$0.00"
+        },
+        {
+          "name": "Sr Vcc",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr UMC",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr UMC",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboArts",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr RoboArts",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Workshop",
+          "teams": "0 / 5",
+          "fee": "$0.00"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr RoboMed",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboCatapult",
+          "teams": "2 / 5",
+          "fee": "$5.00"
+        },
+        {
+          "name": "Early Exhibition",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboMed",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr UMC Scholarship",
+          "teams": "2 / 5",
+          "fee": "$35.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "WS_UMC_Scholarship",
+      "url": "https://www.robofest.net/rms/sites/2027/WS_UMC_Scholarship",
+      "location": "Southfield, MI",
+      "region": "MI",
+      "date": "2026-10-17",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2026-10-15",
+      "status": "Past",
+      "venue": "LTU CS Robotics Lab",
+      "address": "21000 W 10 Mile Road Room J234, Southfield, MI 48075",
+      "note": "This free workshop is available for High School (Grade 9-12) students registered for the UMC Scholarship competition to prepare for the event using VEX IQ robot kits and VEXCodeIQ. Students who attend this workshop may borrow a VEX IQ robot kit for the competition on October 31.",
+      "divisions": [
+        {
+          "name": "Workshop",
+          "teams": "0 / 5",
+          "fee": "$0.00"
+        }
+      ]
+    },
+    {
+      "id": "Tripoli_Libya",
+      "url": "https://www.robofest.net/rms/sites/2027/Tripoli_Libya",
+      "location": "Tripoli",
+      "region": "International",
+      "date": "2026-10-30",
+      "time": "10:00AM - 5:00PM",
+      "registration_closes": "2026-10-27",
+      "status": "Past",
+      "venue": "School of Tomorrow Generation",
+      "address": "Salah Aldeen-Qasser Nin Ghashir Rd, Tripoli, Libya",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "2 / 6",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "3 / 6",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "2 / 6",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "3 / 6",
+          "fee": "Collected by Site Host"
+        }
+      ]
+    },
+    {
+      "id": "UMC_Scholarship_LTU",
+      "url": "https://www.robofest.net/rms/sites/2027/UMC_Scholarship_LTU",
+      "location": "Southfield, MI",
+      "region": "MI",
+      "date": "2026-10-31",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2026-10-21",
+      "status": "Past",
+      "venue": "LTU CS Robotics Lab",
+      "address": "21000 W 10 Mile Road Room J234, Southfield, MI 48075",
+      "note": "Robofest is hosting the 4th annual Unknown Mission Scholarship Challenge for High School students to compete to win a $17,000 Annual LTU Scholarship. Individual students or Teams of 2 will be challenged to build and program a robot kit to solve a task in a limited amount of time. Review the UMC Rules on the UMC page for the list of allowable Robot Kits and parts. Free Workshop on 10/17 and a limited number of VEX IQ robot kits are available.",
+      "divisions": [
+        {
+          "name": "Sr UMC Scholarship",
+          "teams": "7 / 7",
+          "fee": "$35.00"
+        }
+      ]
+    },
+    {
+      "id": "Pre-Registration",
+      "url": "https://www.robofest.net/rms/sites/2027/Pre-Registration",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2026-12-31",
+      "time": "12:00PM - 12:30PM",
+      "registration_closes": "2026-12-31",
+      "status": "Closed",
+      "venue": "LTU Robofest - Pre-Registration",
+      "address": "",
+      "note": "THIS PRE-REGISTRATION SITE IS FOR US TEAMS TO REGISTER AND SUBMIT PAYMENT (not an actual event). Team registration will be transferred from this site to a preferred US Qualifier or US Championship Open Category once all registration sites have opened.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "3 / 15",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "2 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "4 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Vcc",
+          "teams": "2 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr UMC",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr UMC",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboArts",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr RoboArts",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr RoboMed",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboMed",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Explorer RoboParade",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr DroneQuest",
+          "teams": "1 / 5",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "WS_GAME_EV3_SPIKE_Scratch",
+      "url": "https://www.robofest.net/rms/sites/2027/WS_GAME_EV3_SPIKE_Scratch",
+      "location": "Southfield, MI",
+      "region": "MI",
+      "date": "2027-01-16",
+      "time": "9:00AM - 12:00PM",
+      "registration_closes": "2027-01-13",
+      "status": "Open",
+      "venue": "CS Robotics Lab",
+      "address": "21000 W 10 Mile Road Room J234, Southfield, MI 48075",
+      "note": "PLEASE REGISTER FOR A COMPETITION BEFORE SELECTING THIS WORKSHOP. This workshop is free for competition teams. Pre-assembled robots will be used for the workshop. If you would like to use your team's own robot, please assemble it per our specifications (send an email to request.) Note that your assigned workshop team ID number will be different than your competition Team ID number.",
+      "divisions": [
+        {
+          "name": "Workshop",
+          "teams": "6 / 8",
+          "fee": "$0.00"
+        }
+      ]
+    },
+    {
+      "id": "Amman_Jordan",
+      "url": "https://www.robofest.net/rms/sites/2027/Amman_Jordan",
+      "location": "Amman",
+      "region": "International",
+      "date": "2027-02-02",
+      "time": "9:00AM - 6:00PM",
+      "registration_closes": "2027-01-22",
+      "status": "Open",
+      "venue": "STEAM Center",
+      "address": "Um alsummaq, fudalah bin Ubayd st. bld 8, Amman, 11821, Jordan",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr RoboArts",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr RoboArts",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Sr RoboMed",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr RoboMed",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Explorer RoboParade",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 15",
+          "fee": "Collected by Site Host"
+        }
+      ]
+    },
+    {
+      "id": "WS_GAME_VEXIQ_VEXcode",
+      "url": "https://www.robofest.net/rms/sites/2027/WS_GAME_VEXIQ_VEXcode",
+      "location": "Southfield, MI",
+      "region": "MI",
+      "date": "2027-02-13",
+      "time": "9:00AM - 12:00PM",
+      "registration_closes": "2027-02-11",
+      "status": "Open",
+      "venue": "CS Robotics Lab",
+      "address": "21000 W 10 Mile Road Room J234, Southfield, MI 48075",
+      "note": "PLEASE REGISTER FOR A COMPETITION BEFORE SELECTING THIS WORKSHOP. This workshop is free for competition teams. Pre-assembled robots will be used for the workshop. If you would like to use your team's own robot, please assemble it per our specifications (send an email to request.) Note that your assigned workshop team ID number will be different than your competition Team ID number.",
+      "divisions": [
+        {
+          "name": "Workshop",
+          "teams": "0 / 8",
+          "fee": "$0.00"
+        }
+      ]
+    },
+    {
+      "id": "Warmup_LTU",
+      "url": "https://www.robofest.net/rms/sites/2027/Warmup_LTU",
+      "location": "Southfield, MI",
+      "region": "MI",
+      "date": "2027-02-13",
+      "time": "1:00PM - 4:30PM",
+      "registration_closes": "2027-02-10",
+      "status": "Closed",
+      "venue": "LTU CS Robotics Lab",
+      "address": "21000 W 10 Mile Road Room J233, Southfield, MI 48075",
+      "note": "Warm Up competition before the local Robofest Qualifiers begin. The main purpose for this event is to train judges for the upcoming season.",
+      "divisions": [
+        {
+          "name": "Warm Up Jr Game",
+          "teams": "0 / 5",
+          "fee": "$0.00"
+        },
+        {
+          "name": "Warm Up Sr Game",
+          "teams": "0 / 5",
+          "fee": "$0.00"
+        }
+      ]
+    },
+    {
+      "id": "Warren_WWMS_MI",
+      "url": "https://www.robofest.net/rms/sites/2027/Warren_WWMS_MI",
+      "location": "Warren, MI",
+      "region": "MI",
+      "date": "2027-03-13",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2027-03-03",
+      "status": "Open",
+      "venue": "Warren Woods Middle School",
+      "address": "13400 E. 12 Mile Rd, Warren, MI 48088",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "6 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Canton_Gallimore_MI",
+      "url": "https://www.robofest.net/rms/sites/2027/Canton_Gallimore_MI",
+      "location": "Canton, MI",
+      "region": "MI",
+      "date": "2027-03-20",
+      "time": "9:00AM - 12:30PM",
+      "registration_closes": "2027-03-10",
+      "status": "Closed",
+      "venue": "Gallimore Elementary School",
+      "address": "8375 N. Sheldon Rd., Canton, MI 48187",
+      "note": "This qualifier site has been established for Gallimore teams only.",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "14 / 14",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Grandville_MI_0320",
+      "url": "https://www.robofest.net/rms/sites/2027/Grandville_MI_0320",
+      "location": "Grandville, MI",
+      "region": "MI",
+      "date": "2027-03-20",
+      "time": "1:00PM - 4:00PM",
+      "registration_closes": "2027-03-10",
+      "status": "Open",
+      "venue": "Grandville Robotics",
+      "address": "4900 Canal, Grandville, MI 49418",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "5 / 15",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Grandville_MI_BottleSumo_0320",
+      "url": "https://www.robofest.net/rms/sites/2027/Grandville_MI_BottleSumo_0320",
+      "location": "Grandville, MI",
+      "region": "MI",
+      "date": "2027-03-20",
+      "time": "9:00AM - 10:00AM",
+      "registration_closes": "2027-03-10",
+      "status": "Open",
+      "venue": "Grandville Robotics",
+      "address": "4900 Canal, Grandville, MI 49418",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 8",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "0 / 16",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 16",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Houston_UrbanSTEM_TX",
+      "url": "https://www.robofest.net/rms/sites/2027/Houston_UrbanSTEM_TX",
+      "location": "Houston, TX",
+      "region": "TX",
+      "date": "2027-03-20",
+      "time": "8:00AM - 3:00PM",
+      "registration_closes": "2027-03-10",
+      "status": "Open",
+      "venue": "Houston City College",
+      "address": "6815 Rustic St, Houston, TX 77087",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "0 / 15",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "2 / 15",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Workshop",
+          "teams": "0 / 5",
+          "fee": "$0.00"
+        }
+      ]
+    },
+    {
+      "id": "ClintonTwp_MISD_MI",
+      "url": "https://www.robofest.net/rms/sites/2027/ClintonTwp_MISD_MI",
+      "location": "Clinton Township, MI",
+      "region": "MI",
+      "date": "2027-04-03",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2027-03-24",
+      "status": "Open",
+      "venue": "MISD",
+      "address": "44001 Garfield Rd., Clinton Township, MI 48038",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "3 / 15",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Lutz_FL",
+      "url": "https://www.robofest.net/rms/sites/2027/Lutz_FL",
+      "location": "Lutz, FL",
+      "region": "FL",
+      "date": "2027-04-03",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2027-03-24",
+      "status": "Open",
+      "venue": "Sunlake Academy of Math and Science",
+      "address": "18681 Dale Mabry Hwy, Lutz, FL 33548",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Ocala_FortKing_FL",
+      "url": "https://www.robofest.net/rms/sites/2027/Ocala_FortKing_FL",
+      "location": "Ocala, FL",
+      "region": "FL",
+      "date": "2027-04-03",
+      "time": "9:00AM - 2:00PM",
+      "registration_closes": "2027-03-24",
+      "status": "Open",
+      "venue": "Fort King Middle School",
+      "address": "545 NE 17th Ave, Ocala, FL 34470",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "ApolloBeach_FL",
+      "url": "https://www.robofest.net/rms/sites/2027/ApolloBeach_FL",
+      "location": "Apollo Beach, FL",
+      "region": "FL",
+      "date": "2027-04-10",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2027-04-07",
+      "status": "Open",
+      "venue": "York Innovation Academy",
+      "address": "5995 Covington Garden Dr., Apollo Beach, FL 33572",
+      "note": "We are so excited to host our first Robofest and offer more opportunities in robotics through this program. It is going to be an amazing fun filled day!",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Explorer RoboParade",
+          "teams": "0 / 5",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "BloomfieldHills_Cranbrook_MI",
+      "url": "https://www.robofest.net/rms/sites/2027/BloomfieldHills_Cranbrook_MI",
+      "location": "Bloomfield Hills, MI",
+      "region": "MI",
+      "date": "2027-04-10",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2027-03-31",
+      "status": "Open",
+      "venue": "Cranbrook Middle School for Boys",
+      "address": "39221 Woodward Ave, Bloomfield Hills, MI 48303",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "RoyalOak_MiddleSchool_MI",
+      "url": "https://www.robofest.net/rms/sites/2027/RoyalOak_MiddleSchool_MI",
+      "location": "Royal Oak, MI",
+      "region": "MI",
+      "date": "2027-04-10",
+      "time": "9:00AM - 1:00PM",
+      "registration_closes": "2027-03-31",
+      "status": "Open",
+      "venue": "Royal Oak Middle School",
+      "address": "709 N. Washington, Royal Oak, MI 48067",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "8 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Video_Qualifier_International",
+      "url": "https://www.robofest.net/rms/sites/2027/Video_Qualifier_International",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "11:00PM - 11:30PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "LTU - International Video Qualifier",
+      "address": "",
+      "note": "The coach must upload a link to the video (YouTube, Vimeo etc) on the team's registration page. Deadline is 11:59 Eastern Time, Monday, April 12, 2027. The following is the suggested video contents: Start with the team and team member introduction, around 5 seconds for each member. Introduce features of the robots, around 5 seconds for each robot. Demonstrate the games or exhibitions; the video should not be edited, once the demo started. Rolling credit and/or acknowledgement (recommended). Adults may help produce the video. If students were involved in the video production work, it should be acknowledged in the rolling credit.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Video_Qualifier_USA",
+      "url": "https://www.robofest.net/rms/sites/2027/Video_Qualifier_USA",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "11:00PM - 11:30PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "LTU - USA Video Qualifier",
+      "address": "",
+      "note": "The coach must upload a link to the video (YouTube, Vimeo etc) on the team's registration page. Deadline is 11:59 Eastern Time, Monday, April 12, 2027. The following is the suggested video contents: Start with the team and team member introduction, around 5 seconds for each member. Introduce features of the robots, around 5 seconds for each robot. Demonstrate the games or exhibitions; the video should not be edited, once the demo started. Rolling credit and/or acknowledgement (recommended). Adults may help produce the video. If students were involved in the video production work, it should be acknowledged in the rolling credit.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "5 / 10",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "5 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Winners_Bangladesh",
+      "url": "https://www.robofest.net/rms/sites/2027/Winners_Bangladesh",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "11:00PM - 11:30PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "Robofest Winners from Bangladesh",
+      "address": "",
+      "note": "Registration Site for Winning Teams in Bangladesh advancing to the Robofest World Championship at KWU in Seoul, South Korea. Only coaches approved by Md. Moonzoor Morshed of Robonauts Ltd. may register teams here. Team rosters must be finalized by April 12, 2027.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 2",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 2",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 2",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "0 / 2",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "0 / 2",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 2",
+          "fee": "$135.00"
+        }
+      ]
+    },
+    {
+      "id": "Winners_Kenya",
+      "url": "https://www.robofest.net/rms/sites/2027/Winners_Kenya",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "10:00AM - 11:30PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "Robofest Winners from Kenya",
+      "address": "",
+      "note": "Registration Site for Winning Teams in Kenya advancing to the Robofest World Championship at KWU in Seoul, South Korea. Only coaches approved by Ms. Christine Onyango of STEMTrix may register teams here. Team rosters must be finalized by April 12, 2027.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Explorer RoboParade",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        }
+      ]
+    },
+    {
+      "id": "Winners_Macau",
+      "url": "https://www.robofest.net/rms/sites/2027/Winners_Macau",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "10:00AM - 11:30PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "Robofest Winners from Macau",
+      "address": "",
+      "note": "Registration Site for Winning Teams in Macau advancing to the Robofest World Championship at KWU in Seoul, South Korea. Only coaches approved by Mr. Justin Chan may register teams here. Team rosters must be finalized by April 12, 2027.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Vcc",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr UMC",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr UMC",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr RoboArts",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr RoboArts",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr RoboMed",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr RoboMed",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Explorer RoboParade",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BipedQuest",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr DroneQuest",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        }
+      ]
+    },
+    {
+      "id": "Winners_SouthKorea",
+      "url": "https://www.robofest.net/rms/sites/2027/Winners_SouthKorea",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "10:00AM - 11:30PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "Robofest Winners from Korea - Sang Sang",
+      "address": "",
+      "note": "Registration Site for Winning Teams in South Korea advancing to the Robofest World Championship at KWU in Seoul, South Korea. Only coaches approved by Mr. Hyorim Choi of Sangsang non-profit corporation may register teams here. Team rosters must be finalized by April 12, 2027.",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        }
+      ]
+    },
+    {
+      "id": "Winners_SouthKorea_II",
+      "url": "https://www.robofest.net/rms/sites/2027/Winners_SouthKorea_II",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "10:00AM - 11:00PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "Robofest Winners from South Korea - LUXROBO",
+      "address": "",
+      "note": "Registration Site for Winning Teams in South Korea advancing to the Robofest World Championship at KWU in Seoul, South Korea. Only coaches approved by Mr. Sanghun Oh of LUXROBO Co., Ltd may register teams here. Team rosters must be finalized by April 12, 2027.",
+      "divisions": [
+        {
+          "name": "Jr Exhibition",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Exhibition",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr Game",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr Vcc",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr UMC",
+          "teams": "0 / 1",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr UMC",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr RoboArts",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr RoboArts",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr RoboMed",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr RoboMed",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        }
+      ]
+    },
+    {
+      "id": "Winners_Thailand",
+      "url": "https://www.robofest.net/rms/sites/2027/Winners_Thailand",
+      "location": "Online Event",
+      "region": "Online",
+      "date": "2027-04-12",
+      "time": "11:00PM - 11:30PM",
+      "registration_closes": "2027-04-12",
+      "status": "Open",
+      "venue": "Robofest Winners from Thailand",
+      "address": "",
+      "note": "Registration Site for Winning Teams in Thailand advancing to the Robofest World Championship at KWU in Seoul, South Korea. Only coaches approved by Mr. Kittinin Peungpohplook of Smart Child Robotics may register teams here. Team rosters must be finalized by April 12, 2027.",
+      "divisions": [
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr BottleSumo Classic",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr RoboParade",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Jr UMC",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        },
+        {
+          "name": "Sr UMC",
+          "teams": "0 / 1",
+          "fee": "$135.00"
+        }
+      ]
+    },
+    {
+      "id": "Grandville_MI_0417",
+      "url": "https://www.robofest.net/rms/sites/2027/Grandville_MI_0417",
+      "location": "Grandville, MI",
+      "region": "MI",
+      "date": "2027-04-17",
+      "time": "2:00PM - 5:00PM",
+      "registration_closes": "2027-04-07",
+      "status": "Open",
+      "venue": "Grandville Robotics",
+      "address": "4900 Canal, Grandville, MI 49418",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr Game",
+          "teams": "0 / 15",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr Game",
+          "teams": "0 / 10",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Grandville_MI_BottleSumo_0417",
+      "url": "https://www.robofest.net/rms/sites/2027/Grandville_MI_BottleSumo_0417",
+      "location": "Grandville, MI",
+      "region": "MI",
+      "date": "2027-04-17",
+      "time": "11:00AM - 1:00PM",
+      "registration_closes": "2027-04-07",
+      "status": "Open",
+      "venue": "Grandville Robotics",
+      "address": "4900 Canal, Grandville, MI 49418",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr BottleSumo Classic",
+          "teams": "0 / 8",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr BottleSumo UL",
+          "teams": "0 / 16",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Jr BottleSumo UL",
+          "teams": "0 / 16",
+          "fee": "$110.00"
+        }
+      ]
+    },
+    {
+      "id": "Grandville_MI_UMC_0417",
+      "url": "https://www.robofest.net/rms/sites/2027/Grandville_MI_UMC_0417",
+      "location": "Grandville, MI",
+      "region": "MI",
+      "date": "2027-04-17",
+      "time": "8:00AM - 10:30AM",
+      "registration_closes": "2027-04-07",
+      "status": "Open",
+      "venue": "Grandville Robotics",
+      "address": "4900 Canal, Grandville, MI 49418",
+      "note": "",
+      "divisions": [
+        {
+          "name": "Jr UMC",
+          "teams": "0 / 1",
+          "fee": "$110.00"
+        },
+        {
+          "name": "Sr UMC",
+          "teams": "0 / 1",
+          "fee": "$110.00"
+        }
+      ]
+    }
+  ]
+}

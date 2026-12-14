@@ -63,6 +63,11 @@ To print every team's mission programs (block-program screenshots plus
 Riptide's Python), run `uv run _tools/print_programs.py`. It writes one PDF per
 team; the details are at the top of that file.
 
+The [Robofest events page](robofest/events.html) is a snapshot of
+<https://www.robofest.net/rms/sites>. Refresh it with
+`uv run _tools/fetch_robofest_events.py` and commit the changed
+`_data/robofest_events.json`.
+
 ## Where everything else went
 
 - **Team blogs** — each team's own repo, created from
